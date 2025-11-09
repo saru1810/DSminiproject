@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">Candidate Merit List</h2>
+
+<div class="card p-4">
+  {% if cands %}
+  <table class="table table-striped text-center align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th>Rank</th>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Score</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for candidate in cands %}
+      <tr>
+        <td>{{ loop.index }}</td>
+        <td>{{ candidate.candidate_id }}</td>
+        <td>{{ candidate.name }}</td>
+        <td>{{ candidate.score }}</td>
+        <td>
+          <a href="/edit/{{ candidate.candidate_id }}" class="text-success fw-bold">✏ Edit</a> |
+          <a href="/delete/{{ candidate.candidate_id }}" class="text-danger fw-bold">🗑 Delete</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="text-center text-muted mb-0">No candidates found. Add one to get started!</p>
+  {% endif %}
+</div>
+{% endblock %}

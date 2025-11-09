@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">🏆 Top Scorer(s)</h2>
+
+<div class="card p-4 col-md-6 mx-auto text-center">
+  {% if cands %}
+    <p class="mb-3"><strong>Top Score:</strong> {{ score }}</p>
+    <table class="table table-bordered text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Score</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for candidate in cands %}
+        <tr>
+          <td>{{ candidate.candidate_id }}</td>
+          <td>{{ candidate.name }}</td>
+          <td>{{ candidate.score }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p>No candidates found.</p>
+  {% endif %}
+</div>
+{% endblock %}

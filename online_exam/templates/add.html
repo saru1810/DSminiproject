@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4 text-success">Add New Candidate</h2>
+
+<div class="card p-4 mx-auto" style="max-width: 500px;">
+  <form method="POST" action="/add">
+    <div class="mb-3">
+      <label class="form-label">Candidate Name</label>
+      <input type="text" name="name" class="form-control" placeholder="Enter name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Score</label>
+      <input type="number" name="score" step="0.01" class="form-control" placeholder="Enter score" required>
+    </div>
+
+    <div class="text-center">
+      <button type="submit" class="btn btn-primary px-4">Add Candidate</button>
+      <a href="/" class="btn btn-secondary px-4 ms-2">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

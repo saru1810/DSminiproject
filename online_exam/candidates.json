@@ -1,0 +1,42 @@
+[
+    {
+        "candidate_id": "C003",
+        "name": "neela",
+        "score": 67.0
+    },
+    {
+        "candidate_id": "C004",
+        "name": "john",
+        "score": 50.0
+    },
+    {
+        "candidate_id": "C009",
+        "name": "SARUMATHI R V",
+        "score": 88.0,
+        "extra": {}
+    },
+    {
+        "candidate_id": "C010",
+        "name": "Roshini",
+        "score": 100.0,
+        "extra": {}
+    },
+    {
+        "candidate_id": "C011",
+        "name": "shivani",
+        "score": 78.0,
+        "extra": {}
+    },
+    {
+        "candidate_id": "C012",
+        "name": "saranya",
+        "score": 66.0,
+        "extra": {}
+    },
+    {
+        "candidate_id": "C013",
+        "name": "Grace",
+        "score": 90.0,
+        "extra": {}
+    }
+]

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">🔍 Search Candidate</h2>
+
+<div class="card p-4 col-md-6 mx-auto">
+  <form method="POST" class="input-group mb-3">
+    <input type="text" name="id" class="form-control" placeholder="Enter Candidate ID (e.g. C001)" required>
+    <button type="submit" class="btn btn-primary">Search</button>
+  </form>
+
+  {% if error %}
+  <div class="alert alert-danger text-center">{{ error }}</div>
+  {% endif %}
+
+  {% if candidate %}
+  <div class="text-center">
+    <h5>✅ Candidate Found:</h5>
+    <p><strong>ID:</strong> {{ candidate.candidate_id }}</p>
+    <p><strong>Name:</strong> {{ candidate.name }}</p>
+    <p><strong>Score:</strong> {{ candidate.score }}</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

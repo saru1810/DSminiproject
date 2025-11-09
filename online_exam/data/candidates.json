@@ -1,0 +1,50 @@
+[
+  {
+    "candidate_id": "c001",
+    "name": "saru",
+    "score": 66.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "c020",
+    "name": "saaru",
+    "score": 45.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "C001",
+    "name": "Asha",
+    "score": 78.5,
+    "extra": {}
+  },
+  {
+    "candidate_id": "C002",
+    "name": "Rahul",
+    "score": 85.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "C003",
+    "name": "Maya",
+    "score": 92.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "C004",
+    "name": "Karthik",
+    "score": 67.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "c009",
+    "name": "rose",
+    "score": 100.0,
+    "extra": {}
+  },
+  {
+    "candidate_id": "C005",
+    "name": "Priya",
+    "score": 85.0,
+    "extra": {}
+  }
+]
